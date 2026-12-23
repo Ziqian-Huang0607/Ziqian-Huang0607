@@ -21,6 +21,9 @@ Every choice you make decides who you are. Not who you are, but who you choose t
 ## 🌐 Socials:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mlfusion@outlook.com) 
 Contact: mlfusion@outlook.com
+## Published Work:
+* [VeraSight: Real-Time Facial Micromovement Sensing and Predictive Behavioral Anomaly Detection](https://dl.acm.org/doi/10.1145/3798063.3837836)
+
 ## Certs:
 * [SQL HackerRank Advanced](https://www.hackerrank.com/certificates/ad02ccc01634)
 * [Python HackerRank Basic](https://www.hackerrank.com/certificates/d53d647f61af)
@@ -44,6 +47,8 @@ Contact: mlfusion@outlook.com
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=Ziqian-Huang0607&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+
+
 
 
 
