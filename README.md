@@ -15,7 +15,7 @@ Student SHSID 28'
 
 Languages: Chinese, English, Cantonese
 
-Every choice you make decides who you are. Not who you are, but who you choose to be?
+Keep your friends close, but your enemies closer.
 
  
 ## 🌐 Socials:
